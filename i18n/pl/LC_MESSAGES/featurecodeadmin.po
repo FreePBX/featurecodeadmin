@@ -9,20 +9,24 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-01-21 10:51+0000\n"
+"POT-Creation-Date: 2026-10-06 07:12-0400\n"
 "PO-Revision-Date: 2023-11-17 14:03+0000\n"
 "Last-Translator: Szymon Wysokinski <szymon.wysokinski@sqspolska.pl>\n"
 "Language-Team: Polish <http://weblate.freepbx.org/projects/freepbx/"
 "featurecodeadmin/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 3.0.1\n"
 
-#: views/main.php:32
+#: Featurecodeadmin.class.php:161
+msgid "(none)"
+msgstr ""
+
+#: views/view.main.list.php:106
 msgid "Actions"
 msgstr "Działania"
 
@@ -30,51 +34,72 @@ msgstr "Działania"
 msgid "Admin"
 msgstr "Administrator"
 
-#: Featurecodeadmin.class.php:65
-#: views/main.php:29
+#: Featurecodeadmin.class.php:341 views/view.main.list.php:103
+#: views/view.main.list.php:149
 msgid "Code"
 msgstr "Kody"
 
-#: views/main.php:53
+#: views/view.main.toolbar.php:9
+msgid "Collapse All"
+msgstr ""
+
+#: Featurecodeadmin.class.php:110
+#, php-format
+msgid "Command [%s] not valid!"
+msgstr ""
+
+#: views/view.main.list.php:135
+msgid "Custom feature codes"
+msgstr ""
+
+#: views/view.main.list.php:51
 msgid "Customize"
 msgstr "Dostosuj"
 
-#: Featurecodeadmin.class.php:64
-#: views/main.php:26
+#: Featurecodeadmin.class.php:340 views/view.main.list.php:100
+#: views/view.main.list.php:146
 msgid "Description"
 msgstr "Opis"
 
-#: views/main.php:57
+#: views/view.main.list.php:53
 msgid "Enabled"
 msgstr "Włączony"
 
-#: featurecodeadmin.i18n.php:4
-#: views/main.php:9
+#: views/view.main.toolbar.php:10
+msgid "Expand All"
+msgstr ""
+
+#: featurecodeadmin.i18n.php:4 views/view.main.toolbar.php:5
 msgid "Feature Code Admin"
 msgstr "Administrator kodów funkcji"
 
-#: page.featurecodeadmin.php:44
+#: views/view.main.list.php:84
 msgid "Feature Code Conflicts with other Extensions"
 msgstr "Kod funkcji powoduje konflikt z innymi numerami"
 
-#: Featurecodeadmin.class.php:62
-#: featurecodeadmin.i18n.php:10
+#: Featurecodeadmin.class.php:339 featurecodeadmin.i18n.php:10
 msgid "Feature Codes"
 msgstr "Kody funkcji"
 
-#: functions.inc.php:20
-msgid "Featurecode: "
-msgstr "Kod funkcji: "
+#: Featurecodeadmin.class.php:476
+#, php-format
+msgid "Featurecode: %s (%s:%s)"
+msgstr ""
 
-#: assets/js/featurecodeadmin.js:29
+#: Featurecodeadmin.class.php:66
+#, php-format
+msgid "Page Not Found (%s)!!!!"
+msgstr ""
+
+#: assets/js/featurecodeadmin.js:36
 msgid "Please enter a Feature Code or uncheck Customize"
 msgstr "Proszę podać kod funkcji lub odznacz opcję Dostosuj"
 
-#: Featurecodeadmin.class.php:25
+#: Featurecodeadmin.class.php:79
 msgid "Reset"
 msgstr "Zresetuj"
 
-#: Featurecodeadmin.class.php:30
+#: Featurecodeadmin.class.php:84
 msgid "Submit"
 msgstr "Wyślij"
 
@@ -89,10 +114,13 @@ msgstr ""
 "użytkownicy mogą wybrać na swoich telefonach, aby korzystać z tej konkretnej "
 "funkcji."
 
-#: page.featurecodeadmin.php:42
+#: views/view.main.list.php:83
 msgid ""
 "You have feature code conflicts with extension numbers in other modules. "
 "This will result in unexpected and broken behavior."
 msgstr ""
 "Występują konflikty kodów funkcji z numerami wewnętrznymi w innych modułach. "
 "Spowoduje to nieoczekiwane i błędne zachowania systemu."
+
+#~ msgid "Featurecode: "
+#~ msgstr "Kod funkcji: "

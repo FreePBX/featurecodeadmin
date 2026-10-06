@@ -3,13 +3,13 @@
 # For licensing information, please see the file named LICENSE located in the module directory
 #
 # FreePBX language template for featurecodeadmin
-# Copyright (C) 2008-2023 Sangoma Technologies, Inc.
+# Copyright (C) 2008-2026 Sangoma Technologies, Inc.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-13 05:18+0000\n"
+"POT-Creation-Date: 2026-10-06 07:12-0400\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: Featurecodeadmin.class.php:162
+#: Featurecodeadmin.class.php:161
 msgid "(none)"
 msgstr ""
 
@@ -26,7 +26,11 @@ msgstr ""
 msgid "Actions"
 msgstr ""
 
-#: Featurecodeadmin.class.php:342
+#: featurecodeadmin.i18n.php:6
+msgid "Admin"
+msgstr ""
+
+#: Featurecodeadmin.class.php:341
 #: views/view.main.list.php:103
 #: views/view.main.list.php:149
 msgid "Code"
@@ -36,7 +40,7 @@ msgstr ""
 msgid "Collapse All"
 msgstr ""
 
-#: Featurecodeadmin.class.php:111
+#: Featurecodeadmin.class.php:110
 #, php-format
 msgid "Command [%s] not valid!"
 msgstr ""
@@ -49,7 +53,7 @@ msgstr ""
 msgid "Customize"
 msgstr ""
 
-#: Featurecodeadmin.class.php:341
+#: Featurecodeadmin.class.php:340
 #: views/view.main.list.php:100
 #: views/view.main.list.php:146
 msgid "Description"
@@ -63,6 +67,7 @@ msgstr ""
 msgid "Expand All"
 msgstr ""
 
+#: featurecodeadmin.i18n.php:4
 #: views/view.main.toolbar.php:5
 msgid "Feature Code Admin"
 msgstr ""
@@ -71,16 +76,17 @@ msgstr ""
 msgid "Feature Code Conflicts with other Extensions"
 msgstr ""
 
-#: Featurecodeadmin.class.php:340
+#: Featurecodeadmin.class.php:339
+#: featurecodeadmin.i18n.php:10
 msgid "Feature Codes"
 msgstr ""
 
-#: Featurecodeadmin.class.php:477
+#: Featurecodeadmin.class.php:476
 #, php-format
 msgid "Featurecode: %s (%s:%s)"
 msgstr ""
 
-#: Featurecodeadmin.class.php:67
+#: Featurecodeadmin.class.php:66
 #, php-format
 msgid "Page Not Found (%s)!!!!"
 msgstr ""
@@ -89,12 +95,19 @@ msgstr ""
 msgid "Please enter a Feature Code or uncheck Customize"
 msgstr ""
 
-#: Featurecodeadmin.class.php:80
+#: Featurecodeadmin.class.php:79
 msgid "Reset"
 msgstr ""
 
-#: Featurecodeadmin.class.php:85
+#: Featurecodeadmin.class.php:84
 msgid "Submit"
+msgstr ""
+
+#: featurecodeadmin.i18n.php:8
+msgid ""
+"The Feature Codes Module is used to enable and disable certain features "
+"available in your PBX and Asterisk, and to set the codes that local users "
+"will dial on their phones to use that particular feature."
 msgstr ""
 
 #: views/view.main.list.php:83

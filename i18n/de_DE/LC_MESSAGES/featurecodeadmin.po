@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-13 05:18+0000\n"
+"POT-Creation-Date: 2026-10-06 07:12-0400\n"
 "PO-Revision-Date: 2018-08-25 12:00+0000\n"
 "Last-Translator: Bastian Mertgen <b.mertgen@bastian-mertgen.de>\n"
 "Language-Team: German <http://*/projects/freepbx/featurecodeadmin/de/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 3.0.1\n"
 
-#: Featurecodeadmin.class.php:162
+#: Featurecodeadmin.class.php:161
 msgid "(none)"
 msgstr ""
 
@@ -28,7 +28,11 @@ msgstr ""
 msgid "Actions"
 msgstr "Aktionen"
 
-#: Featurecodeadmin.class.php:342 views/view.main.list.php:103
+#: featurecodeadmin.i18n.php:6
+msgid "Admin"
+msgstr "Administrator"
+
+#: Featurecodeadmin.class.php:341 views/view.main.list.php:103
 #: views/view.main.list.php:149
 msgid "Code"
 msgstr "Code"
@@ -37,7 +41,7 @@ msgstr "Code"
 msgid "Collapse All"
 msgstr ""
 
-#: Featurecodeadmin.class.php:111
+#: Featurecodeadmin.class.php:110
 #, php-format
 msgid "Command [%s] not valid!"
 msgstr ""
@@ -50,7 +54,7 @@ msgstr ""
 msgid "Customize"
 msgstr "Benutzerdefiniert"
 
-#: Featurecodeadmin.class.php:341 views/view.main.list.php:100
+#: Featurecodeadmin.class.php:340 views/view.main.list.php:100
 #: views/view.main.list.php:146
 msgid "Description"
 msgstr "Beschreibung"
@@ -63,7 +67,7 @@ msgstr "Aktiviert"
 msgid "Expand All"
 msgstr ""
 
-#: views/view.main.toolbar.php:5
+#: featurecodeadmin.i18n.php:4 views/view.main.toolbar.php:5
 msgid "Feature Code Admin"
 msgstr "Funktionscode Administrator"
 
@@ -71,16 +75,16 @@ msgstr "Funktionscode Administrator"
 msgid "Feature Code Conflicts with other Extensions"
 msgstr "Der Code steht im Konflikt mit einer anderen Nebenstelle"
 
-#: Featurecodeadmin.class.php:340
+#: Featurecodeadmin.class.php:339 featurecodeadmin.i18n.php:10
 msgid "Feature Codes"
 msgstr "Funktionscodes"
 
-#: Featurecodeadmin.class.php:477
+#: Featurecodeadmin.class.php:476
 #, php-format
 msgid "Featurecode: %s (%s:%s)"
 msgstr ""
 
-#: Featurecodeadmin.class.php:67
+#: Featurecodeadmin.class.php:66
 #, php-format
 msgid "Page Not Found (%s)!!!!"
 msgstr ""
@@ -91,13 +95,20 @@ msgstr ""
 "Bitte geben Sie einen Code ein oder deaktivieren Sie die Option "
 "Benutzerdefiniert"
 
-#: Featurecodeadmin.class.php:80
+#: Featurecodeadmin.class.php:79
 msgid "Reset"
 msgstr "Zurücksetzen"
 
-#: Featurecodeadmin.class.php:85
+#: Featurecodeadmin.class.php:84
 msgid "Submit"
 msgstr "Absenden"
+
+#: featurecodeadmin.i18n.php:8
+msgid ""
+"The Feature Codes Module is used to enable and disable certain features "
+"available in your PBX and Asterisk, and to set the codes that local users "
+"will dial on their phones to use that particular feature."
+msgstr ""
 
 #: views/view.main.list.php:83
 msgid ""
@@ -106,9 +117,6 @@ msgid ""
 msgstr ""
 "Sie haben Funktionscode-Konflikte mit Nebenstellennummern in anderen "
 "Modulen. Dies wird zu unerwartetem Verhalten führen."
-
-#~ msgid "Admin"
-#~ msgstr "Administrator"
 
 #~ msgid "Featurecode: "
 #~ msgstr "Funktionscode: "
