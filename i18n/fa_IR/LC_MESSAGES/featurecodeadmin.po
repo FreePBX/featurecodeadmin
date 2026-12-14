@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-06 07:12-0400\n"
+"POT-Creation-Date: 2026-12-14 01:50-0500\n"
 "PO-Revision-Date: 2016-06-24 08:14+0200\n"
 "Last-Translator: Media <mousavi.media@gmail.com>\n"
 "Language-Team: Persian (Iran) <http://weblate.freepbx.org/projects/freepbx/"
@@ -25,7 +25,7 @@ msgstr ""
 msgid "(none)"
 msgstr ""
 
-#: views/view.main.list.php:106
+#: views/view.main.list.php:103
 msgid "Actions"
 msgstr "عملیات"
 
@@ -33,8 +33,8 @@ msgstr "عملیات"
 msgid "Admin"
 msgstr "مدیر"
 
-#: Featurecodeadmin.class.php:341 views/view.main.list.php:103
-#: views/view.main.list.php:149
+#: Featurecodeadmin.class.php:341 views/view.main.list.php:100
+#: views/view.main.list.php:145
 msgid "Code"
 msgstr "کد"
 
@@ -47,20 +47,20 @@ msgstr ""
 msgid "Command [%s] not valid!"
 msgstr ""
 
-#: views/view.main.list.php:135
+#: views/view.main.list.php:131
 msgid "Custom feature codes"
 msgstr ""
 
-#: views/view.main.list.php:51
+#: views/view.main.list.php:49
 msgid "Customize"
 msgstr "سفارشی"
 
-#: Featurecodeadmin.class.php:340 views/view.main.list.php:100
-#: views/view.main.list.php:146
+#: Featurecodeadmin.class.php:340 views/view.main.list.php:97
+#: views/view.main.list.php:142
 msgid "Description"
 msgstr "شرح"
 
-#: views/view.main.list.php:53
+#: views/view.main.list.php:51
 msgid "Enabled"
 msgstr "فعال"
 
@@ -72,7 +72,7 @@ msgstr ""
 msgid "Feature Code Admin"
 msgstr "کد ویژه محیط مدیریت"
 
-#: views/view.main.list.php:84
+#: views/view.main.list.php:82
 msgid "Feature Code Conflicts with other Extensions"
 msgstr "کد ویژه با سایر برنامه‌ ها تداخل دارد"
 
@@ -109,7 +109,7 @@ msgid ""
 "will dial on their phones to use that particular feature."
 msgstr ""
 
-#: views/view.main.list.php:83
+#: views/view.main.list.php:81
 msgid ""
 "You have feature code conflicts with extension numbers in other modules. "
 "This will result in unexpected and broken behavior."

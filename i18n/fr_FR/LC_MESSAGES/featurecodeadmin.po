@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-06 07:12-0400\n"
+"POT-Creation-Date: 2026-12-14 01:50-0500\n"
 "PO-Revision-Date: 2021-09-22 17:00+0000\n"
 "Last-Translator: jeremie cattan <freepbx@famillecattan.com>\n"
 "Language-Team: French <http://weblate.freepbx.org/projects/freepbx/"
@@ -35,7 +35,7 @@ msgstr ""
 msgid "(none)"
 msgstr ""
 
-#: views/view.main.list.php:106
+#: views/view.main.list.php:103
 msgid "Actions"
 msgstr "Actions"
 
@@ -43,8 +43,8 @@ msgstr "Actions"
 msgid "Admin"
 msgstr "Admin"
 
-#: Featurecodeadmin.class.php:341 views/view.main.list.php:103
-#: views/view.main.list.php:149
+#: Featurecodeadmin.class.php:341 views/view.main.list.php:100
+#: views/view.main.list.php:145
 msgid "Code"
 msgstr "Code"
 
@@ -57,20 +57,20 @@ msgstr ""
 msgid "Command [%s] not valid!"
 msgstr ""
 
-#: views/view.main.list.php:135
+#: views/view.main.list.php:131
 msgid "Custom feature codes"
 msgstr ""
 
-#: views/view.main.list.php:51
+#: views/view.main.list.php:49
 msgid "Customize"
 msgstr "Personnaliser"
 
-#: Featurecodeadmin.class.php:340 views/view.main.list.php:100
-#: views/view.main.list.php:146
+#: Featurecodeadmin.class.php:340 views/view.main.list.php:97
+#: views/view.main.list.php:142
 msgid "Description"
 msgstr "Description"
 
-#: views/view.main.list.php:53
+#: views/view.main.list.php:51
 msgid "Enabled"
 msgstr "Activé"
 
@@ -82,7 +82,7 @@ msgstr ""
 msgid "Feature Code Admin"
 msgstr "Admin de Code de Caractéristique"
 
-#: views/view.main.list.php:84
+#: views/view.main.list.php:82
 msgid "Feature Code Conflicts with other Extensions"
 msgstr "Conflits de Code de Caractéristique avec d'autres Extensions"
 
@@ -123,7 +123,7 @@ msgstr ""
 "les codes que les utilisateurs locaux composeront sur leurs téléphones pour "
 "utiliser cette fonction particulière."
 
-#: views/view.main.list.php:83
+#: views/view.main.list.php:81
 msgid ""
 "You have feature code conflicts with extension numbers in other modules. "
 "This will result in unexpected and broken behavior."
