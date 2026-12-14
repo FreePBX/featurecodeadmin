@@ -4,8 +4,7 @@ function get_new_row($item, $itemParent = null, $conflict = array())
 	$new_row = '
 	<div class="element-container %%__HAS-ERROR__%%">
 		<div class="row">
-			<div class="form-group">
-				<div class="col-lg-5 col-md-5 col-sm-12 col-xs-12">
+				<div class="col-lg-5 col-md-5 col-sm-12 col-12">
 					%%__TAB_SUBITEM_START__%%
 					<i class="fa fa-chevron-right" aria-hidden="true"></i>
 					<i class="fa fa-chevron-right" aria-hidden="true"></i>
@@ -15,10 +14,10 @@ function get_new_row($item, $itemParent = null, $conflict = array())
 						<i class="fa fa-question-circle fpbx-help-icon" data-for="%%__FEATURE__%%"></i>
 					%%__IF_HELP_END__%%
 				</div>
-				<div class="col-lg-4 col-md-3 col-sm-7 col-xs-12">
-					<input type="text" name="fc[%%__MODULE__%%][%%__FEATURE__%%][code]" value="%%__CODE__%%" id="custom_%%__ID__%%" data-default="%%__DEFAULT__%%" placeholder="%%__DEFAULT__%%" data-custom="%%__CUSTOM__%%" class="form-control extdisplay" %%__IS_CUSTOM_INPUT__%% required pattern="[0-9A-D\*#]*">
+				<div class="col-lg-4 col-md-3 col-sm-7 col-12">
+					<input type="text" name="fc[%%__MODULE__%%][%%__FEATURE__%%][code]" value="%%__CODE__%%" id="custom_%%__ID__%%" data-default="%%__DEFAULT__%%" placeholder="%%__DEFAULT__%%" data-custom="%%__CUSTOM__%%" class="form-control extdisplay fc-code" %%__IS_CUSTOM_INPUT__%% required pattern="[0-9A-D\*#]*">
 				</div>
-				<div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 col-actions">
+				<div class="col-lg-3 col-md-4 col-sm-5 col-12 col-actions">
 					<span class="radioset">
 						<input type="checkbox" data-for="custom_%%__ID__%%" name="fc[%%__MODULE__%%][%%__FEATURE__%%][customize]" class="custom" id="usedefault_%%__ID__%%" %%__IS_CUSTOM_CHECK__%%>
 						<label for="usedefault_%%__ID__%%">%%__LABEL_CUSTOMIZE__%%</label>
@@ -28,7 +27,6 @@ function get_new_row($item, $itemParent = null, $conflict = array())
 						<label for="ena_%%__ID__%%">%%__LABEL_ENABLED__%%</label>
 					</span>
 				</div>
-			</div>
 		</div>
 		<div class="row">
 			<div class="col-md-12">
@@ -95,17 +93,15 @@ $any_show_all = true;
                 <div class="section" data-id="<?php echo $rawname?>">
                     <div class="element-container hidden-xs">
                         <div class="row">
-                            <div class="form-group">
-                                <div class="col-lg-5 col-md-5 col-sm-12 col-xs-12">
+                                <div class="col-lg-5 col-md-5 col-sm-12 col-12">
                                     <h4><?php echo _("Description")?></h4>
                                 </div>
-                                <div class="col-lg-4 col-md-3 col-sm-7 col-xs-6">
+                                <div class="col-lg-4 col-md-3 col-sm-7 col-6">
                                     <h4><?php echo _("Code")?></h4>
                                 </div>
-                                <div class="col-lg-3 col-md-4 col-sm-5 col-xs-6 col-actions">
+                                <div class="col-lg-3 col-md-4 col-sm-5 col-6 col-actions">
                                     <h4><?php echo _("Actions")?></h4>
                                 </div>
-                            </div>
                         </div>
                     </div>
                     <?php

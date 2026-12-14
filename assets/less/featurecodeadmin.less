@@ -15,3 +15,28 @@
 .col-actions {
     text-align: center;
 }
+
+input.form-control.fc-code:read-only {
+    background-color: #e9ecef;
+}
+
+/* This page has no .form-group, so the warning icon stays in normal
+   flow and wraps above the full-width input. */
+form[name=frmAdmin] .element-container > .row > div[class*="col-"] {
+    position: relative;
+
+    > .input-warn {
+        position: absolute;
+        top: 50%;
+        right: 16px;
+        transform: translateY(-50%);
+        margin: 0;
+        line-height: 1;
+        z-index: 2;
+        color: #A02121 !important;
+    }
+
+    > .input-warn + .form-control {
+        padding-right: 32px;
+    }
+}
